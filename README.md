@@ -10,7 +10,7 @@ $ whoami
 
 I clean messy data before I model it. Most of ML is the part nobody posts about.
 
-![186 LeetCode](https://img.shields.io/badge/LeetCode-186_solved-2ea44f?style=flat-square) ![706 books](https://img.shields.io/badge/books_indexed-706-blue?style=flat-square) ![700k zeros](https://img.shields.io/badge/zero_ratings_caught-700k%2B-orange?style=flat-square) ![CGPA](https://img.shields.io/badge/CGPA-8.14-lightgrey?style=flat-square)
+![186 LeetCode](https://img.shields.io/badge/LeetCode-186_solved-2ea44f?style=flat-square) ![706 books](https://img.shields.io/badge/books_indexed-706-blue?style=flat-square) ![700k zeros](https://img.shields.io/badge/zero_ratings_caught-700k%2B-orange?style=flat-square) 
 
 ```text
 $ ls projects/
