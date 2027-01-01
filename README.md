@@ -32,4 +32,4 @@ $ cat now.txt
 
 DSA daily. SQL deeper. Statistics honest. Building in public, badly lit hours included.
 
-[LinkedIn](https://www.linkedin.com/in/asthashukla126) · [LeetCode](https://leetcode.com/u/shubhi702/) · [X](https://x.com/astha31185) · [Kaggle](https://www.kaggle.com/asthashukla126)
+[LinkedIn](https://www.linkedin.com/in/asthashukla126) · [LeetCode](https://leetcode.com/u/shubhi702/) · [X](https://x.com/elsewhenn) · [Kaggle](https://www.kaggle.com/asthashukla126)
